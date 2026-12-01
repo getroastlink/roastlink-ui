@@ -1,19 +1,18 @@
 {
-  "name": "RoastLink ONE V2",
-  "version": "2.0.0",
-  "notes": "USB installation only. Erases all device data, including settings and recordings. ONE V2 (MAX31856) only.",
-  "changelog_url": "https://app.notion.com/p/3a7d045abe438142b616d3e11b25a1ec",
+  "name": "RoastLink ONE V2 USB",
+  "version": "2.0.7",
+  "new_install_prompt_erase": false,
+  "new_install_improv_wait_time": 0,
   "builds": [
     {
       "chipFamily": "ESP32-C6",
       "parts": [
         {
-          "path": "roastlink-onev2-v2.0.0-c9094e19ba0e-merged.bin",
+          "path": "roastlink-onev2-v2.0.7-642470fa7f93-usb.bin?sha256=642470fa7f93a6b635c2943c7c92abbf5d8157170a66196a61782708d3696aa5",
           "offset": 0
         }
       ]
     }
   ],
-  "new_install_prompt_erase": false,
-  "new_install_improv_wait_time": 0
+  "notes": "USB installation erases all settings and recordings. Complete setup after updating."
 }

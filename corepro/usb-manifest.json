@@ -1,6 +1,6 @@
 {
-  "name": "RoastLink CORE PRO USB recovery",
-  "version": "2.0.6",
+  "name": "RoastLink CORE PRO USB",
+  "version": "2.0.7",
   "new_install_prompt_erase": false,
   "new_install_improv_wait_time": 0,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "roastlink-corepro-v2.0.6-32a94867c280-usb.bin?sha256=32a94867c280e55b72cbbf1b42c910d0f1912fda08a045f782c001156e7e001b",
+          "path": "roastlink-corepro-v2.0.7-778729d4209e-usb.bin?sha256=778729d4209e78c3877399f24c3096936ece5f1944feb2b84f8a353258f6d529",
           "offset": 0
         }
       ]
