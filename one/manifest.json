@@ -1,6 +1,6 @@
 {
   "name": "RoastLink ONE V2 USB",
-  "version": "2.0.7",
+  "version": "2.0.8",
   "new_install_prompt_erase": false,
   "new_install_improv_wait_time": 0,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32-C6",
       "parts": [
         {
-          "path": "roastlink-onev2-v2.0.7-642470fa7f93-usb.bin?sha256=642470fa7f93a6b635c2943c7c92abbf5d8157170a66196a61782708d3696aa5",
+          "path": "roastlink-onev2-v2.0.8-b361bdb6eddb-usb.bin?sha256=b361bdb6eddb10c4aa8f7f607ca2e439eef9f51eb5e3fffd84b37e7a12c2575d",
           "offset": 0
         }
       ]

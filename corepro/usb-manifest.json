@@ -1,6 +1,6 @@
 {
   "name": "RoastLink CORE PRO USB",
-  "version": "2.0.7",
+  "version": "2.0.8",
   "new_install_prompt_erase": false,
   "new_install_improv_wait_time": 0,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "roastlink-corepro-v2.0.7-778729d4209e-usb.bin?sha256=778729d4209e78c3877399f24c3096936ece5f1944feb2b84f8a353258f6d529",
+          "path": "roastlink-corepro-v2.0.8-cd9ed30e09a8-usb.bin?sha256=cd9ed30e09a81e5120d0e8a75ea94d5836a16e9d0bb7cd04b28e3cccf0a27e46",
           "offset": 0
         }
       ]

@@ -1,9 +1,9 @@
 {
-  "version": "2.0.7",
-  "path": "roastlink-corepro-v2.0.7-778729d4209e-usb.bin?sha256=778729d4209e78c3877399f24c3096936ece5f1944feb2b84f8a353258f6d529",
-  "mergedSha256": "778729d4209e78c3877399f24c3096936ece5f1944feb2b84f8a353258f6d529",
-  "sha256": "ac0b58cb98c6f531337dd2a564b21939e37bfdbd327090933f59d1d5a8413b68",
+  "version": "2.0.8",
+  "path": "roastlink-corepro-v2.0.8-cd9ed30e09a8-usb.bin?sha256=cd9ed30e09a81e5120d0e8a75ea94d5836a16e9d0bb7cd04b28e3cccf0a27e46",
+  "mergedSha256": "cd9ed30e09a81e5120d0e8a75ea94d5836a16e9d0bb7cd04b28e3cccf0a27e46",
+  "sha256": "a99f58a4cf2d7eefafb6cc4166ddadf24a3604eaabd6ed3b23f67c5e323bd314",
   "partitionSha256": "4fd22eaa867a832567fff970db4d2cd2149e5ba037869b4295fcaf1cee4a6dbf",
-  "size": 2917760,
-  "md5": "eea673f74aa97caabc560886abad6ec2"
+  "size": 2936304,
+  "md5": "0a874429efea25689333366c82372abf"
 }
