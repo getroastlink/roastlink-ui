@@ -1,9 +1,9 @@
 {
   "model": "TWO+ V4",
-  "version": "2.0.7",
-  "bin": "https://ota.roastlink.com/twoplusv4/roastlink-twoplusv4-v2.0.7.bin",
-  "size": 2487600,
-  "sha256": "436213b75ae88ca8c3e1fa4842fbfc9210598cf02e597860e1580d0d3eeb6c09",
-  "notes": "TWO+ V4 supports checked firmware updates, Cloud monitoring and native recording backup, socket-based temperature compensation, HDC2010 humidity and battery-backed time. View full release notes before installing.",
+  "version": "2.0.8",
+  "bin": "https://ota.roastlink.com/twoplusv4/roastlink-twoplusv4-v2.0.8.bin",
+  "size": 2487952,
+  "sha256": "afd6cbb880794c9423a2a49fe9a2f6d5434fb32e52d9afdc3485a0ff092d7c62",
+  "notes": "TWO+ firmware update 2.0.8.",
   "changelog_url": "https://app.notion.com/p/3a7d045abe438142b616d3e11b25a1ec"
 }
