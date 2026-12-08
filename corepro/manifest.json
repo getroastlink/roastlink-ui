@@ -1,9 +1,9 @@
 {
   "model": "CORE PRO",
-  "version": "2.0.3",
-  "bin": "https://ota.roastlink.com/corepro/roastlink-corepro-v2.0.3.bin",
-  "size": 2765536,
-  "sha256": "c5b57eb14bd38d73dd40f045272d64e93e72c7ae6036b5943710295570fd0892",
-  "notes": "CORE PRO 2.0.3 improves guided lid calibration, setup messages and sensor labels. From 1.1.7: run fan calibration before using heat. View full release notes.",
+  "version": "2.0.8",
+  "bin": "https://ota.roastlink.com/corepro/roastlink-corepro-v2.0.8.bin",
+  "size": 2936304,
+  "sha256": "723aa12b888db959034111083b2c625cc4dac5ac04bcb198a9f09279a94e7529",
+  "notes": "CORE PRO 2.0.8 smooths the AutoRoast transition from preheat to profile control, simplifies the roast screen, and makes Artisan heater nudges cumulative. From 1.1.7: run fan calibration before using heat.",
   "changelog_url": "https://app.notion.com/p/3a7d045abe438142b616d3e11b25a1ec"
 }
