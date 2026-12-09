@@ -4,7 +4,7 @@
 
 `XREAD` is the versioned BLE sensor response for RoastLink integrations that need the complete set of available temperature, ambient, and humidity readings.
 
-It is available on BLE-capable production firmware in the TWO and CORE families. ONE devices do not expose this BLE service.
+It is available on BLE-capable production firmware in the TWO and CORE families, and on wireless ONE running 2.0.8 with HiBean BLE enabled. See the [ONE API guide](ONE-API.md) for setup and the single-probe mapping.
 
 ## Transport
 
@@ -41,8 +41,8 @@ XREAD;1;U=C;BT=205.4;BTOK=1;ET=218.7;ETOK=1;TH1=190.2;TH1OK=1;TH2=165.8;TH2OK=1;
 | `ET` / `ETOK` | Environment thermocouple socket temperature and validity. |
 | `TH1` / `TH1OK` | Thermistor channel 1 temperature and validity. |
 | `TH2` / `TH2OK` | Thermistor channel 2 temperature and validity. |
-| `AT` / `ATOK` | SHT31 ambient temperature and validity. |
-| `AH` / `AHOK` | SHT31 relative humidity and validity. |
+| `AT` / `ATOK` | Ambient temperature and validity. |
+| `AH` / `AHOK` | Ambient relative humidity and validity. |
 
 For an unavailable, disconnected, or invalid sensor, its value is `nan` and the matching `OK` field is `0`.
 
@@ -50,19 +50,21 @@ For an unavailable, disconnected, or invalid sensor, its value is `nan` and the 
 XREAD;1;U=F;BT=401.7;BTOK=1;ET=425.2;ETOK=1;TH1=nan;TH1OK=0;TH2=176.4;TH2OK=1;AT=nan;ATOK=0;AH=nan;AHOK=0\r\n
 ```
 
-`BT` and `ET` are reported independently. A failed thermocouple socket is never substituted with the value from the other socket.
+On TWO+/CORE devices, `BT` and `ET` are the configured channels; settings such as channel mirroring or swapping can affect the mapping. On ONE they mirror the same probe and their validity flags match.
 
 ## Sensor Mapping
 
 | Device family | `TH1` | `TH2` |
 | --- | --- | --- |
+| ONE (USB release 2.0.8) | Unavailable | Unavailable |
 | TWO | Optional NTC or ADS1115 channel | Unavailable |
 | TWO+ / TWO+ V2 | Board NTC | Unavailable |
 | TWO+ V3 | BT socket thermistor | ET socket thermistor |
+| TWO+ V4 (2.0.8) | BT socket cold-junction temperature | ET socket cold-junction temperature |
 | CORE | Optional NTC or ADS1115 channel | Unavailable |
 | CORE V2 / CORE V3 | Thermistor GPIO1 | Thermistor GPIO2 |
 
-`AT` and `AH` are available whenever the optional SHT31 sensor is detected.
+On ONE, `AT` is available when the ambient reading is valid. Humidity is not reported: `AH=nan;AHOK=0`. On TWO+ V4, `AT` is the mean of `TH1` and `TH2` when both are valid. `AH` is read independently from the built-in humidity sensor; use `ATOK` and `AHOK` separately. On other TWO+/CORE firmware, ambient fields depend on the installed sensor and firmware.
 
 ## Client Requirements
 
