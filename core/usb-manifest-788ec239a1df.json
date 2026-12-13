@@ -1,0 +1,17 @@
+{
+  "name": "RoastLink CORE USB",
+  "version": "2.0.9",
+  "new_install_prompt_erase": false,
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "roastlink-core-v2.0.9-788ec239a1df-usb.bin?sha256=788ec239a1df0a99e01e23ffc2f009bddf13fd45ad57738a13d8afc132f74ef2",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
