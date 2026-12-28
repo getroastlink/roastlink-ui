@@ -1,0 +1,17 @@
+{
+  "name": "RoastLink TWO+ V4 USB",
+  "version": "2.0.13",
+  "new_install_prompt_erase": false,
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "roastlink-twoplusv4-v2.0.13-17181497553b-usb.bin?sha256=17181497553b8d0457be3875caadf2f04087b3f33b7d68c530b3df8698c2683f",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
