@@ -1,7 +1,9 @@
 {
+  "model": "CORE V2",
   "version": "1.1.7",
   "bin": "https://ota.roastlink.com/corev2/roastlink-corev2-v1.1.7.bin",
-  "sha256": "",
+  "size": 2218816,
+  "sha256": "f58ea496398c26ba3d5f50d8965466d7020b261d249c97800f59a864d93a9faf",
   "notes": "Improved CORE PRO AutoRoast setup, charge progression, and cooldown fan control. View the full release notes before installing.",
   "changelog_url": "https://app.notion.com/p/3a7d045abe438142b616d3e11b25a1ec"
 }
